@@ -1,0 +1,3 @@
+git+https://github.com/cluic/wxauto.git
+google-genai
+python-dotenv
