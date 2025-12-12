@@ -5,7 +5,6 @@ WeChat Bot
 一个基于 PC 微信 (wxauto) 和 Google Gemini (google-genai) 的自动回复机器人。
 支持上下文理解（通过 Gemini 3.0 Pro）和 Google Search 联网搜索能力。
 
-Author: [Your Name/Handle]
 License: MIT
 """
 
