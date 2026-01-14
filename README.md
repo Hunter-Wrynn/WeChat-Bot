@@ -98,4 +98,7 @@ python wechat.py "某某群聊"
 
 ## License
 
+magnet:?xt=urn:btih:fc0a90cb47251361d696fd2057e82d3f3ee2b108&dn=zh-cn_windows_10_business_editions_version_22h2_updated_oct_2023_x64_dvd_eb713365.iso&xl=6467465216
+
+
 MIT License
